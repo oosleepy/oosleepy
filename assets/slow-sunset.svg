@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="120" viewBox="0 0 400 120" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">Slow sunset</title>
+  <desc id="desc">A small pixel-edged sun slowly dips behind a quiet horizon.</desc>
+  <defs>
+    <clipPath id="sun-above-horizon"><rect x="0" y="0" width="400" height="66"/></clipPath>
+  </defs>
+  <g clip-path="url(#sun-above-horizon)">
+    <path d="M184 27h32v4h4v4h4v16h-4v4h-4v4h-32v-4h-4v-4h-4V35h4v-4h4z" fill="#bd785d">
+      <animateTransform attributeName="transform" type="translate" values="0 3;0 -5;0 3" keyTimes="0;.5;1" keySplines=".42 0 .58 1;.42 0 .58 1" calcMode="spline" dur="24s" repeatCount="indefinite"/>
+    </path>
+  </g>
+  <path d="M106 66H294" stroke="#788274" stroke-width="1" stroke-linecap="round"/>
+  <g stroke="#788274" stroke-width="1" stroke-linecap="round" opacity=".72">
+    <path d="M164 76h72"><animate attributeName="opacity" values=".3;.72;.3" dur="8s" repeatCount="indefinite"/></path>
+    <path d="M145 86h35M208 86h48"><animate attributeName="opacity" values=".65;.25;.65" dur="9s" repeatCount="indefinite"/></path>
+    <path d="M170 96h60"><animate attributeName="opacity" values=".25;.6;.25" dur="10s" repeatCount="indefinite"/></path>
+  </g>
+</svg>
