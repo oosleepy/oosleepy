@@ -1,5 +1,5 @@
-<p align="center">
-  <img src="assets/night-shift.svg" alt="A quiet night shift: a moon above a softly lit window, with a blinking cursor" width="760" />
-</p>
+## hey, i'm sleepy 👋
 
-<p align="center"><sub>usually somewhere between “what if…” and making it work.</sub></p>
+usually building something or figuring out why it stopped working.
+
+<p><img src="assets/bug-run.svg" alt="A tiny pixel bug wandering along a dotted line" width="360" /></p>
