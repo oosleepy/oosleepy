@@ -1,3 +1,3 @@
 <p align="center">
-  <img src="assets/slow-sunset.svg" alt="A small pixel-edged sun slowly dipping behind a quiet horizon" width="400" />
+  <img src="assets/profile-loop.svg" alt="A tiny pixel bug walking slowly back and forth along a dotted line" width="480" />
 </p>

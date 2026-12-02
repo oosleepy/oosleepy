@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="100" viewBox="0 0 480 100" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">A little pixel bug on a walk</title>
+  <desc id="desc">A tiny pixel bug walks slowly back and forth along a dotted line.</desc>
+  <path d="M24 67H456" stroke="#858d7e" stroke-width="1" stroke-dasharray="1 6" stroke-linecap="round" opacity=".62"/>
+  <circle cx="24" cy="67" r="1.5" fill="#858d7e" opacity=".62"/>
+  <circle cx="456" cy="67" r="1.5" fill="#858d7e" opacity=".62"/>
+  <g>
+    <animateTransform attributeName="transform" type="translate"
+      values="24 0;434 0;434 0;24 0;24 0"
+      keyTimes="0;.43;.50;.93;1"
+      keySplines=".42 0 .58 1;0 0 1 1;.42 0 .58 1;0 0 1 1"
+      calcMode="spline" dur="28s" repeatCount="indefinite"/>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -1;0 0" dur="1.8s" repeatCount="indefinite"/>
+      <g transform="translate(0 47)" shape-rendering="crispEdges">
+        <!-- facing right -->
+        <g>
+          <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;.45;.50;.95;1" dur="28s" repeatCount="indefinite"/>
+          <path d="M15 7 18 3M19 7 22 4" stroke="#858d7e" stroke-width="1" stroke-linecap="square"/>
+          <rect x="7" y="6" width="3" height="2" fill="#858d7e"/>
+          <rect x="12" y="6" width="3" height="2" fill="#858d7e"/>
+          <rect x="14" y="7" width="7" height="7" fill="#858d7e"/>
+          <rect x="5" y="8" width="11" height="9" fill="#858d7e"/>
+          <rect x="2" y="10" width="3" height="4" fill="#858d7e"/>
+          <rect x="7" y="17" width="3" height="3" fill="#858d7e"/>
+          <rect x="12" y="17" width="3" height="3" fill="#858d7e"/>
+          <rect x="18" y="9" width="2" height="2" fill="#d18b6a"/>
+        </g>
+        <!-- facing left -->
+        <g transform="translate(22 0) scale(-1 1)">
+          <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.45;.50;.95;1" dur="28s" repeatCount="indefinite"/>
+          <path d="M15 7 18 3M19 7 22 4" stroke="#858d7e" stroke-width="1" stroke-linecap="square"/>
+          <rect x="7" y="6" width="3" height="2" fill="#858d7e"/>
+          <rect x="12" y="6" width="3" height="2" fill="#858d7e"/>
+          <rect x="14" y="7" width="7" height="7" fill="#858d7e"/>
+          <rect x="5" y="8" width="11" height="9" fill="#858d7e"/>
+          <rect x="2" y="10" width="3" height="4" fill="#858d7e"/>
+          <rect x="7" y="17" width="3" height="3" fill="#858d7e"/>
+          <rect x="12" y="17" width="3" height="3" fill="#858d7e"/>
+          <rect x="18" y="9" width="2" height="2" fill="#d18b6a"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
